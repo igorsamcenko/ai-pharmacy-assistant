@@ -1,7 +1,7 @@
 import { isProtectedProductionDatabaseHost } from "./productionDatabaseHost";
 
 const EXPECTED_WORKFLOW = "Official registry parity and gated sync";
-const EXPECTED_REPOSITORY = "igsamchenko-cmyk/ai-pharmacy-assistant";
+const EXPECTED_REPOSITORY = "igorsamcenko/ai-pharmacy-assistant";
 const EXPECTED_PURPOSE = "post-apply-registry-search-smoke";
 const EXPECTED_PROFILE_PURPOSE = "production-registry-search-profile";
 const EXPECTED_ENVIRONMENT = "production-registry-sync";

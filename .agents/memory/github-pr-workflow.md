@@ -5,7 +5,7 @@ description: How to create a feature branch, commit, push, and open a PR from th
 
 # GitHub feature-branch + PR workflow
 
-Repo: `igsamchenko-cmyk/ai-pharmacy-assistant` (private). `origin` remote is
+Repo: `igorsamcenko/ai-pharmacy-assistant` (private). `origin` remote is
 stored WITHOUT a token (URL scrubbed); the GitHub token comes from
 `listConnections("github")[0].settings.access_token` in the code_execution
 sandbox.

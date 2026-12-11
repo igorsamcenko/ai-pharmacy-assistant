@@ -23,7 +23,7 @@ function protectedEnvironment(): RegistryAuditReconciliationEnvironment {
     REGISTRY_SYNC_ENVIRONMENT: "production-registry-sync",
     GITHUB_ACTIONS: "true",
     GITHUB_WORKFLOW: "Official registry parity and gated sync",
-    GITHUB_REPOSITORY: "igsamchenko-cmyk/ai-pharmacy-assistant",
+    GITHUB_REPOSITORY: "igorsamcenko/ai-pharmacy-assistant",
     GITHUB_EVENT_NAME: "workflow_dispatch",
     GITHUB_REF: "refs/heads/main",
     GITHUB_RUN_ID: "12345",
